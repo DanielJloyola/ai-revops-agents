@@ -25,6 +25,12 @@ Agents and skills built with Claude and Claude Code. Each one encodes the org's 
 | [quarterly-deck](agents/quarterly-deck) | Builds the frozen data pack behind the quarterly marketing recap | Hard abort on any dataset-vs-aggregate mismatch |
 | [coverage-mapping](agents/coverage-mapping) | Turns a client's site list into a 12-tab provider coverage report | Haversine proximity model; runnable demo on synthetic data |
 
+**Prototype**
+
+| Agent | What it does | Highlights |
+|---|---|---|
+| [signal-to-outreach](agents/signal-to-outreach) | Tiers target accounts, drafts outreach only when there is a live buying signal, and checks every draft | Flags facts the model was never given; stop rule on error rate; runnable demo with tests |
+
 ## How the numbers stay right
 
 An agent that is wrong with confidence is worse than no agent. Every agent here is built to prove its numbers before anyone sees them:

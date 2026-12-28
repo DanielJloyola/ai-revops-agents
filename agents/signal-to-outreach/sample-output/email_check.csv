@@ -1,0 +1,7 @@
+account,tier,result,reasons
+Bluestem Physical Therapy,A,REVIEW,Tier A; 1-in-10 sample
+Copper Ridge Rehab,A,REVIEW,not in inputs: Phoenix; Tier A
+Northfield PT Partners,B,BLOCK,"opens with ""I saw that"""
+Willow Bend Clinics,A,BLOCK,"no live, sourced signal; percentage"
+Harbor Point Therapy,A,BLOCK,"no live, sourced signal; no sign-off"
+Quarry Hill Therapy,B,READY,
