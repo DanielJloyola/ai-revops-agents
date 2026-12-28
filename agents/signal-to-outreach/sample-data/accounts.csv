@@ -1,0 +1,11 @@
+account,domain,state,sites_primary,sites_secondary,count_confirmed,contact_name,contact_title,signal_type,signal,signal_date,signal_source,other_context
+Bluestem Physical Therapy,bluestem-pt.example,KS,7,7,yes,Dana Whitlock,Chief Operating Officer,hiring,Bluestem posted for a Patient Scheduling Coordinator,2026-12-09,https://bluestem-pt.example/careers,
+Copper Ridge Rehab,copperridge.example,AZ,3,3,yes,Marcus Teel,Director of Operations,new_site,Copper Ridge opened a Mesa Verde clinic,2026-11-20,https://copperridge.example/news,The practice treats sports and post-surgical patients
+Harbor Point Therapy,harborpoint.example,MD,6,8,yes,Lena Ortiz,VP of Operations,,,,,
+Juniper Spine and Sport,juniperspine.example,CO,4,4,no,Owen Baird,Practice Administrator,hiring,Juniper posted for two Front Desk Schedulers,2026-12-14,https://juniperspine.example/jobs,
+Lakeshore Movement Group,lakeshoremove.example,MI,5,5,yes,Priya Nand,Chief Operating Officer,hiring,Lakeshore posted for a Scheduler,2026-08-03,https://lakeshoremove.example/team,
+Northfield PT Partners,northfieldpt.example,MN,4,4,yes,Carl Jensen,Executive Director,acquisition,Northfield joined a regional therapy network,2026-12-02,https://northfieldpt.example/news,
+Pinecrest Rehab,pinecrest.example,GA,3,3,yes,Tasha Boyd,Director of Operations,,,,,
+Saltgrass Therapy,saltgrass.example,TX,2,4,yes,Ray Molina,Owner,hiring,Saltgrass posted for a Scheduler,2026-12-10,https://saltgrass.example/careers,
+Willow Bend Clinics,willowbend.example,OH,6,6,yes,Grace Liu,Chief Operating Officer,hiring,Willow Bend posted for a Scheduling Manager,2026-12-16,,
+Quarry Hill Therapy,quarryhill.example,PA,4,4,yes,Simon Drake,Chief Operating Officer,new_leader,Quarry Hill named a new operations director,2026-12-01,https://quarryhill.example/news,

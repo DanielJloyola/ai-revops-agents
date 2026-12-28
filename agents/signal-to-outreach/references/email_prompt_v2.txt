@@ -1,0 +1,20 @@
+Write Email 1 to {first_name}, {title} at {account}.
+
+Facts you may use:
+- Signal: {signal}
+- Signal source: {signal_source}
+- Number of clinics: {sites}
+- Other context: {other_context}
+Use nothing else.
+
+1. Open with the signal in one plain sentence. Vary the opening; do not start with "I saw that".
+2. Say what it often means for patient scheduling work. Hedge it.
+3. Say what Acme Scheduling does: referral intake, appointment booking, reminders and
+   rescheduling. Staff handle exceptions.
+4. Insert one [PROOF POINT: who, what measure].
+5. End with one question they can answer in a sentence.
+
+Sign off with "Best," then "Daniel".
+Under 100 words, not counting the sign-off. No percentages, customer names, software
+integrations, or claims about revenue.
+If the signal is blank, return SKIP.
